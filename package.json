@@ -1,0 +1,49 @@
+{
+  "name": "generate-python-project",
+  "displayName": "Python Project API",
+  "description": "This extension provides a complete folder structure for a RESTful API application built with Flask, including Docker integration and ORM support.",
+  "icon": "assets/apipy-logo.png",
+  "version": "0.0.4",
+  "engines": {
+    "vscode": "^1.46.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:ppc.PythonProjectAPI"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ppc.PythonProjectAPI",
+        "title": "Python Project API"
+      }
+    ]
+  },
+  "keywords": [
+    "python",
+    "API Restful",
+    "backend",
+    "Flask"
+  ],
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "author": {
+    "name": "Estevam Souza",
+    "email": "estevamsouzalaureth@gmail.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/generate-python-project.git"
+  },
+  "publisher": "EstevamSouza",
+  "bugs": {
+    "url": "https://github.com/estevam5s/generate-python-project/issues"
+  },
+  "homepage": "https://github.com/estevam5s/generate-python-project#readme"
+}
